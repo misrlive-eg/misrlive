@@ -1,0 +1,9 @@
+{
+  "name": "misr-live",
+  "version": "1.0.0",
+  "description": "مصر لايف - موقع إخباري عربي مع لوحة تحكم للنشر",
+  "main": "index.js",
+  "scripts": { "start": "node --no-warnings index.js", "seed": "node --no-warnings seed.js" },
+  "engines": { "node": ">=22.13" },
+  "license": "UNLICENSED"
+}
